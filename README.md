@@ -10,10 +10,36 @@ Simulate equity trades with ₹10,00,000 virtual capital, stress-test beta-weigh
   <img src="https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=0b0e14" alt="React + Vite" />
   <img src="https://img.shields.io/badge/Node.js-Express-10B981?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js + Express" />
   <img src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB + Mongoose" />
-  <img src="https://img.shields.io/badge/UI-Dark%20Terminal-181F2E?style=for-the-badge" alt="Dark Terminal UI" />
+  <img src="https://img.shields.io/badge/UI-Dark%20Terminal-181F2E?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Dark Terminal UI" />
 </p>
 
 </div>
+
+---
+
+## Screenshots
+
+### Trading Terminal & Live Holdings
+<p align="center">
+  <img src="assets/terminal-holdings.png" alt="PaperStreet live NSE watchlist, KPI strip, holdings table, and order ticket" width="100%" />
+</p>
+
+### Market-Crash Stress-Test Simulator
+<p align="center">
+  <img src="assets/stress-test.png" alt="PaperStreet beta-weighted market-crash stress-test simulator showing projected equity drawdown" width="100%" />
+</p>
+
+### Strategy Trade Journal & Order Ticket
+<table>
+  <tr>
+    <td width="63%" valign="top">
+      <img src="assets/strategy-journal.png" alt="PaperStreet strategy performance cards and filterable trade journal ledger" width="100%" />
+    </td>
+    <td width="37%" valign="top">
+      <img src="assets/order-ticket.png" alt="PaperStreet buy order ticket with strategy tag, target, stop-loss, and trade thesis" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -75,8 +101,8 @@ flowchart LR
 ### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/shambhavi-singh29/paperstreet.git](https://github.com/shambhavi-singh29/paperstreet.git)
-cd paperstreet
+git clone [https://github.com/shambhavi-singh29/Paperstreet.git](https://github.com/shambhavi-singh29/Paperstreet.git)
+cd Paperstreet
 ```
 
 ### 2. Start the Backend
@@ -107,6 +133,11 @@ Open **`http://localhost:5173`** in your browser.
 
 ```text
 paperstreet/
+├── assets/
+│   ├── terminal-holdings.png     # Live watchlist, KPI strip & holdings screenshot
+│   ├── stress-test.png           # Market-crash simulator screenshot
+│   ├── strategy-journal.png      # Strategy analytics & trade ledger screenshot
+│   └── order-ticket.png          # Order execution & trade thesis ticket screenshot
 ├── backend/
 │   ├── data/stocks.js            # 12-stock NSE catalog (sectors, base prices, betas) & demo seed
 │   ├── models/Portfolio.js       # Mongoose schema for holdings, orders, and alerts
